@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#1C595C">
+  <meta name="description" content="مشاهده مشخصات و مطالب شماره‌های نشریه دانشجویی اتحاد">
+
+  <title>شماره نشریه | اتحاد</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html#top" class="brand">
+        <span class="brand-mark">ا</span>
+
+        <span class="brand-text">
+          <strong>اتحاد</strong>
+          <small>نشریه دانشجویی</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="باز کردن منو"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="main-nav">
+        <a href="index.html#latest">تازه‌ترین مطالب</a>
+        <a href="articles.html">آرشیو مطالب</a>
+        <a href="issues.html">آرشیو شماره‌ها</a>
+        <a href="index.html#topics">حوزه‌ها</a>
+        <a href="index.html#about">درباره اتحاد</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- Issue Detail -->
+  <main class="container issue-detail-page">
+
+    <a href="issues.html" class="back-link">
+      بازگشت به آرشیو شماره‌ها
+    </a>
+
+
+    <!-- Loading and Error Message -->
+    <p
+      id="issue-detail-message"
+      class="articles-message"
+      role="status"
+    >
+      در حال دریافت اطلاعات شماره...
+    </p>
+
+
+    <!-- Issue Content -->
+    <article id="issue-detail-view" hidden>
+
+
+      <!-- Issue Header -->
+      <section class="issue-detail-header">
+
+        <div
+          id="issue-detail-cover"
+          class="issue-detail-cover"
+        >
+          <!-- Issue cover will be loaded here -->
+        </div>
+
+
+        <div class="issue-detail-info">
+
+          <span
+            id="issue-detail-number"
+            class="issue-number"
+          ></span>
+
+          <h1 id="issue-detail-title"></h1>
+
+          <p
+            id="issue-detail-period"
+            class="issue-period"
+          ></p>
+
+          <p
+            id="issue-detail-description"
+            class="issue-description"
+          ></p>
+
+          <div
+            id="issue-detail-download"
+            class="issue-detail-download"
+          >
+            <!-- PDF link will be loaded here -->
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- Issue Articles -->
+      <section class="issue-articles-section">
+
+<!-- PDF Viewer -->
+
+<section
+  id="issue-pdf-section"
+  class="issue-pdf-section"
+  hidden
+>
+
+  <div class="issue-section-heading">
+
+    <span class="eyebrow">نسخه دیجیتال</span>
+
+    <h2>مطالعه نسخه کامل نشریه</h2>
+
+    <p>
+      نسخه کامل این شماره را در همین صفحه مطالعه کن
+      یا فایل آن را دریافت کن.
+    </p>
+
+  </div>
+
+
+  <!-- PDF Preview -->
+
+  <div class="issue-pdf-viewer-wrap">
+
+    <iframe
+      id="issue-pdf-viewer"
+      title="نمایش PDF نشریه اتحاد"
+      loading="lazy"
+    ></iframe>
+
+  </div>
+
+
+  <!-- PDF Actions -->
+
+  <div class="issue-pdf-actions">
+
+    <a
+      id="issue-pdf-open"
+      class="issue-view-link"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      بازکردن در صفحه جداگانه
+    </a>
+
+    <a
+      id="issue-pdf-download"
+      class="issue-download"
+      href="#"
+      download
+    >
+      دانلود فایل PDF
+    </a>
+
+  </div>
+
+</section>
+
+        <div class="issue-section-heading">
+
+          <span class="eyebrow">در این شماره می‌خوانید</span>
+
+          <h2>مطالب این شماره</h2>
+
+          <p>
+            نوشته‌ها و مقاله‌هایی که در این شماره از اتحاد منتشر شده‌اند.
+          </p>
+
+        </div>
+
+
+        <div
+          id="issue-articles-list"
+          class="articles-grid"
+        >
+          <!-- Related articles will be loaded here -->
+        </div>
+
+
+        <p
+          id="issue-articles-message"
+          class="articles-message"
+          role="status"
+        >
+          هنوز مقاله‌ای به این شماره متصل نشده است.
+        </p>
+
+      </section>
+
+    </article>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div>
+        <strong>اتحاد</strong>
+        <p>روایت اندیشه، جامعه و دانشگاه</p>
+      </div>
+
+      <span>
+        نشریه دانشجویی | انجمن اسلامی دانشجویان دانشگاه قم
+      </span>
+
+    </div>
+  </footer>
+
+</body>
+</html>
